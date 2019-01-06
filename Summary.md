@@ -1,4 +1,3 @@
-# Summary
 The purpose of this post is to explain what PGP is and how to use it to secure digital communications. While PGP is frequently used together with other tools for anonymity, like Tor or I2P, that is not the purpose of this guide. The PGP encrypted messages do not have to be sent over email. Messages can be easily sent over SMS, Facebook, or any application that will allow you to paste in the encrypted message. The message could also be contained in an encrypted file and sent as an attachment or stored on a shared file system. This guide will cover the basic tasks required to:
 * Install a PGP application
 * Create a PGP keypair
