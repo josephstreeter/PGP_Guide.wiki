@@ -18,13 +18,9 @@ If the content of the message is confidential, sign and encrypt. It may not matt
 For most messages that are sent security is just not necessary. The remaining messages can be encrypted or signed and encrypted. The confidential information could include bank numbers, social security numbers, credit card numbers, etc. The definition of confidential information is up to you, but its probably safer to sign and encrypt unnecessarily than allow sensitive information to be discovered and used against you. Signing without encryption is probably the least used method, but it is available.
 
 ## PGP MIME attachments and the Mail.app PGP plugin
-It is possible to use PGP to send encrypted attachments (e.g. PGP MIME type), instead of using plain text (e.g. PGP INLINE).
-* Attachments are a pain in the ass.
-* People who use mail plugins for encryption have no idea how they work; the result is a false sense of security.
-* Inline text works places where attachments don't (the shell, Facebook, iMessage, etc.).
+It is possible to use PGP to send encrypted attachments (e.g. PGP MIME type), instead of using plain text (e.g. PGP INLINE). There are also PGP plugins for mail clients (e.g. Mail.app PGP plugin) that make sending and receiving PGP encrypted emails easier. Below are a few reasons to avoid both attachments and mail client plugins:
 
-Conversely, some PGP n00bs want to know why I don't recommend using a PGP plugin for their email client (i.e., the Mail.app PGP plugin).
-Here's why:
-* The majority of people who have sent me MIME test emails using the Mail.app plugins sent undecryptable messages, because they have no idea what they're doing or how it works.
-* When a plugin generates an attachment and sends it before you can see what is going on, you have no idea what is happening or if it is working.
-* Lots of applications and email clients do not have PGP built in, so you need inline anyway.
+* Attachments can be difficult to work with, especially if the recipient isn't expecting or able to handle attachments
+* Inline text is more versatile than attachments since they can be used in the shell, SMS, Facebook, iMessage, etc.
+* Mail plugins may result is a false sense of security because the user doesn't know what the plugin is actually doing
+* Plugins will generate an attachment and send it before the sender can review the message - a message could inadvertently be sent in plain text
